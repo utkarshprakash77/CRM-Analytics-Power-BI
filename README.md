@@ -1,55 +1,32 @@
-# CRM-Analytics
-CRM Analytics Dashboard 📊🚀
-Overview
-This CRM Analytics Dashboard provides actionable insights into customer interactions, sales performance, and marketing effectiveness. Using Tableau, SQL, and Salesforce CRM Analytics (CRMA), this project helps businesses optimize customer segmentation, improve retention, and drive revenue growth.
+# CRM Analytics Dashboard (Power BI)
 
-Features
-✅ Sales Performance Tracking – Analyze revenue trends, top-performing products, and sales rep performance.
-✅ Customer Segmentation – Group customers based on engagement, purchase behavior, and lifetime value.
-✅ Churn Prediction – Identify high-risk customers and implement retention strategies.
-✅ Marketing Effectiveness Analysis – Measure campaign ROI and lead conversion rates.
-✅ Automated ETL Pipelines – Streamline data ingestion using SQL, Airflow, and Snowflake.
+A BI capstone project that analyses CRM data on leads, accounts and opportunities.
 
-Tech Stack
-BI & Visualization: Tableau, Salesforce CRM Analytics (CRMA)
-Databases & Querying: SQL, Snowflake
-ETL & Data Engineering: Airflow, Tableau Prep Builder
-Programming (Optional): Python for data wrangling & predictive modeling
-Project Structure
-graphql
-Copy
-Edit
-📂 crm-analytics-project  
- ├── 📁 data                  # Raw & processed data files  
- ├── 📁 dashboards            # Tableau & CRM Analytics dashboards  
- ├── 📁 scripts               # SQL queries & Python scripts  
- ├── 📁 reports               # Analysis reports & insights  
- ├── README.md                # Project documentation  
-Installation & Usage
-1️⃣ Clone the repository:
+## Dashboards
 
-bash
-Copy
-Edit
-git clone https://github.com/yourusername/crm-analytics.git
-cd crm-analytics
-2️⃣ Set up dependencies (if applicable):
+**Lead dashboard**
+- Total leads, conversion rate, converted accounts and converted opportunities
+- Expected amount from converted leads
+- Leads by source, industry and stage
+- Filters for year, country, status and product category
 
-Install Python libraries: pip install pandas numpy sqlalchemy
-Connect to Snowflake/Salesforce/Tableau as per project requirements.
-3️⃣ Run ETL pipeline:
+**Opportunity dashboard**
+- Expected amount, active opportunities, win rate, loss rate and conversion rate
+- Opportunities by industry and year, and expected amount by opportunity type
+- Closed won, active and total opportunity comparisons, and expected vs forecast
+- Filters for year, industry, stage and order finalized
 
-Execute SQL queries for data extraction.
-Run Airflow DAGs for automated data processing.
-4️⃣ Open the Tableau dashboard to explore insights.
+## Tools
+- **Power BI** for the dashboards
+- **MySQL** to hold the CRM tables
+- **Excel / CSV** for the source data
 
-Business Impact
-📈 Optimized decision-making with real-time CRM insights.
-🔍 Increased customer retention by 20% using churn analysis.
-⚡ Reduced reporting time by 60% through ETL automation.
+## Files
+| File | Contents |
+|---|---|
+| `Power BI Dashboard Building CRM_Project.pdf` | Export of the two dashboards |
+| `SQL_Data` | MySQL dump of the CRM tables |
+| `CRM Project.zip` | Datasets (CSV and Excel), KPI slides, column descriptions and SQL file |
 
-Contributing
-Feel free to fork this repository and suggest improvements via pull requests! 💡
-
-Contact
+## Author
 Utkarsh Prakash | https://github.com/utkarshprakash77
